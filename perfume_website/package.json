@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "start": "vite"
+    "start": "node init && vite"
   },
   "devDependencies": {
     "autoprefixer": "^10.4.12",
